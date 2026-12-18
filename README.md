@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard built on the Sample Superstore dataset. The project covers the full workflow: cleaning the raw data, creating helper columns, building pivot tables, and presenting the results in a dashboard with slicers.
 
-![Dashboard Preview](images/Dashboard1.png)
+![Dashboard Preview](Dashboard1.png)
 
 ## Project Overview
 
